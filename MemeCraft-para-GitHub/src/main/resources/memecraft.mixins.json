@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.memecraft.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ServerPlayerMixin",
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "ServerLevelMixin",
+    "MemesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

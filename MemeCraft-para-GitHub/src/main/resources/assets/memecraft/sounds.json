@@ -1,0 +1,47 @@
+{
+  "funk": {
+    "sounds": [
+      "memecraft:funk"
+    ]
+  },
+  "trombon": {
+    "sounds": [
+      "memecraft:trombon"
+    ]
+  },
+  "bonk": {
+    "sounds": [
+      "memecraft:bonk"
+    ]
+  },
+  "bocina": {
+    "sounds": [
+      "memecraft:bocina"
+    ]
+  },
+  "ender_pearl": {
+    "sounds": [
+      "memecraft:ender_pearl"
+    ]
+  },
+  "golden_apple": {
+    "sounds": [
+      "memecraft:golden_apple"
+    ]
+  },
+  "enchanted_golden_apple": {
+    "sounds": [
+      "memecraft:enchanted_golden_apple"
+    ]
+  },
+  "totem": {
+    "sounds": [
+      "memecraft:totem"
+    ]
+  },
+  "risa": {
+    "sounds": [
+      "memecraft:risa"
+    ]
+  }
+}
